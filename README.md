@@ -1,11 +1,13 @@
 # Hi, I'm Navjot Singh 👋
 
-**Integrated BCA + MCA student from Amritsar, India — building AI products with Python, Java and JavaScript.**
+**Integrated BCA + MCA student at Guru Nanak Dev University, Amritsar, Punjab — building AI products with Python, Java and JavaScript.**
 
-I like building things that solve real problems: local-first AI tools, data dashboards, and web apps for students. Currently open to internships.
+I like building things that solve real problems: local-first AI tools, data dashboards, and web apps for students. Currently seeking 2027 internships. I love games and AI.
 
 🌐 **Portfolio:** https://navjot07x-dev.github.io/
-📍 Amritsar, India
+💼 **LinkedIn:** https://www.linkedin.com/in/navjot07x
+📍 Amritsar, Punjab, India
+🗣️ Punjabi (native) · Hindi · English (reading & writing)
 
 ## 🚀 Featured projects
 
@@ -17,6 +19,10 @@ I like building things that solve real problems: local-first AI tools, data dash
 - **[Attendance Tracker](https://github.com/navjot07x-dev/attendance-tracker)** — Subject-wise attendance with 75% threshold warnings.
 - **[Library Management](https://github.com/navjot07x-dev/library-management)** — Console-based library system in Java with issue/return, late fines and file persistence.
 
+## 🎓 Certifications
+
+16 certifications on LinkedIn, including AI For Everyone (DeepLearning.AI), Generative AI Fundamentals (IBM), Claude Code in Action (Anthropic) and Open Source Software Development Methods (The Linux Foundation).
+
 ## 🛠️ Tech I work with
 
 **Languages:** Python · Java · JavaScript · SQL · HTML/CSS
@@ -27,5 +33,6 @@ I like building things that solve real problems: local-first AI tools, data dash
 
 - Portfolio: https://navjot07x-dev.github.io/
 - GitHub: https://github.com/navjot07x-dev
+- LinkedIn: https://www.linkedin.com/in/navjot07x
 
 > Learning daily & building cool stuff 🚀
