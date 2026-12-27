@@ -21,7 +21,7 @@ I like building things that solve real problems: local-first AI tools, data dash
 
 ## 🎓 Certifications
 
-16 certifications on LinkedIn, including AI For Everyone (DeepLearning.AI), Generative AI Fundamentals (IBM), Claude Code in Action (Anthropic) and Open Source Software Development Methods (The Linux Foundation).
+15 certifications on LinkedIn, including AI For Everyone (DeepLearning.AI), Generative AI Fundamentals (IBM), Claude Code in Action (Anthropic) and Open Source Software Development Methods (The Linux Foundation).
 
 ## 🛠️ Tech I work with
 
